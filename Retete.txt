@@ -1,0 +1,30 @@
+3
+Faringosept,Paracetamol,Tusin
+21,22,31
+6,11.3,19.8
+0,3,4
+Mihai Gheorghe
+2
+Strepsils,Nurofen
+12,11
+10,12.5
+0,2
+Mihaita Piticu
+4
+Nurofen,Aspacardin,Betaloc,Viagra
+12,3,4,10
+11,21.3,12.7,32.71
+2,12,21,10
+Ionel Pacatos
+1
+Tavanic
+15
+12.1
+6
+Georgescu Ioana
+3
+Strepsils,CalmoTusin,Betaloc+
+12,12,15
+10,17.9,15.7
+0,2,6
+Ionescu Marcel

@@ -1,0 +1,44 @@
+102
+Proiect1
+Spitalul Fundeni
+3
+Ionescu Vasile
+Ionescu Mihai
+Ionescu Tudor
+120000
+104
+Proiect2
+Scoala nr 1
+4
+Tudor Mihaela
+Visinescu Ion
+Ivan Turbinca
+Mihai Gheorghe
+34000
+104
+Proiect2
+Scoala nr 2
+4
+Tudor Mihai
+Visine Ion
+Ivan George
+Mihai Gheorghe
+34089
+107
+Proiect3
+CSIE
+3
+Tudor Ionica
+Visinescu Pavel
+Ivan Ionel
+115000
+119
+Proiect4
+Casa de Cultura
+5
+Tudoroniu Alex
+Ionescu Ana
+Vasilescu Vasile
+Georgescu Calin
+Cezar Vasile
+34000

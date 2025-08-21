@@ -1,0 +1,25 @@
+1
+Schimb Roti
+Georgescu Vasile
+203.12
+45
+5
+Schimb ulei
+Marinescu Danela
+324.21
+156
+7
+Schimb antigel
+Mihaita Mihaita
+231.9
+121
+10
+Vopsit
+Joicu Viorel
+432.21
+245
+11
+Schimbat frane
+Joicu Viorel
+212
+78

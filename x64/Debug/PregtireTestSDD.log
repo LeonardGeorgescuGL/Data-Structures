@@ -1,0 +1,69 @@
+﻿  ABC.c
+  Cozi&Stive.c
+  Examen.c
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(33,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(33,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(34,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(34,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(35,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(35,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(36,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(36,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(37,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(37,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(38,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(38,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(39,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(39,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(40,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(40,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(41,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(41,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(42,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(42,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(43,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'unsigned __int64'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(43,9):
+      consider using '%lld' in the format string
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(43,9):
+      consider using '%Id' in the format string
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(43,9):
+      consider using '%I64d' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(44,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(44,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(45,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'size_t'
+      D:\PregtireTestSDD\PregtireTestSDD\Examen.c(45,9):
+      consider using '%zd' in the format string
+  
+D:\PregtireTestSDD\PregtireTestSDD\Examen.c(32,10): warning C4101: 'm2': unreferenced local variable
+  Hash.c
+  HEAP.c
+  HT2.c
+  Liste.c
+  ListeCirc.c
+  ListeCirc2.c
+  ListeDuble.c
+  Generating Code...
+  PregtireTestSDD.vcxproj -> D:\PregtireTestSDD\x64\Debug\PregtireTestSDD.exe

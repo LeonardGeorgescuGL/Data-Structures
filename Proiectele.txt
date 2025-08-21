@@ -1,0 +1,24 @@
+102
+Proiect1
+Spitalul Fundeni
+120000.00
+101
+Proiect2
+Scoala nr 1
+34000.00
+104
+Proiect2
+Scoala nr 2
+34089.00
+104
+Proiect2
+Scoala nr 2
+34089.00
+127
+Proiect3
+CSIE
+115000.00
+119
+Proiect4
+Casa de Cultura
+34000.00
